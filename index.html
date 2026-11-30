@@ -1,529 +1,720 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
   <meta charset="utf-8">
-  <meta content="width=device-width, initial-scale=1.0" name="viewport">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sabih Ali — Frontend Developer</title>
+  <meta name="description" content="Sabih Ali is a frontend developer with 7+ years of experience building web apps, admin dashboards and eCommerce platforms with React, Next.js, Vue, React Native, TypeScript and Tailwind CSS.">
+  <meta name="theme-color" content="#0b0c0e">
 
-  <title>Sabih Ali Front End UI UX Developer and Designer</title>
-  <meta content="Experienced Front-end Developer with over 5 years of expertise in designing and developing user-centric web applications. Proficient in modern JavaScript frameworks and libraries like React, Next.js, and Vue, delivering optimized and scalable UI solutions." name="description">
-  <meta content="Senior UI Developer, UI Developer, React Developer, React Native Developer, Next Js Developer, Vue Js Developer, Freelancer, Creative UI Developer" name="keywords">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Sabih Ali — Frontend Developer">
+  <meta property="og:description" content="7+ years building web apps, dashboards and products with React, Next.js, Vue, React Native and TypeScript.">
+  <meta name="twitter:card" content="summary">
 
-  <!-- Favicons -->
-  <link href="assets/img/favicon.png" rel="icon">
-  <link href="assets/img/apple-touch-icon.png" rel="apple-touch-icon">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="assets/img/favicon.png" type="image/png" sizes="32x32">
+  <link rel="manifest" href="site.webmanifest">
+  <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
 
-  <!-- Google Fonts -->
-  <link href="https://fonts.googleapis.com/css?family=Open+Sans:300,300i,400,400i,600,600i,700,700i|Raleway:300,300i,400,400i,500,500i,600,600i,700,700i|Poppins:300,300i,400,400i,500,500i,600,600i,700,700i" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@300..700&family=Geist+Mono:wght@400;500&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
 
-  <!-- Vendor CSS Files -->
-  <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
-  <link href="assets/vendor/icofont/icofont.min.css" rel="stylesheet">
-  <link href="assets/vendor/boxicons/css/boxicons.min.css" rel="stylesheet">
-  <link href="assets/vendor/venobox/venobox.css" rel="stylesheet">
-  <link href="assets/vendor/owl.carousel/assets/owl.carousel.min.css" rel="stylesheet">
-  <link href="assets/vendor/aos/aos.css" rel="stylesheet">
-
-  <!-- Template Main CSS File -->
-  <link href="assets/css/style.css" rel="stylesheet">
-
-  
-  <!-- =======================================================
-  * Template Name: MyResume - v3.0.0
-  * Template URL: https://bootstrapmade.com/free-html-bootstrap-template-my-resume/
-  * Author: BootstrapMade.com
-  * License: https://bootstrapmade.com/license/
-  ======================================================== -->
+  <link rel="stylesheet" href="assets/css/site.css">
+  <script>document.documentElement.classList.add("js")</script>
 </head>
+<body id="top">
+  <a class="skip" href="#main">Skip to content</a>
 
-<body>
-
-  <!-- ======= Mobile nav toggle button ======= -->
-  <button type="button" class="mobile-nav-toggle d-xl-none"><i class="icofont-navigation-menu"></i></button>
-
-  <!-- ======= Header ======= -->
-  <header id="header" class="d-flex flex-column justify-content-center">
-
-    <nav class="nav-menu">
-      <ul>
-        <li class="active"><a href="#hero"><i class="bx bx-home"></i> <span>Home</span></a></li>
-        <li><a href="#skills"><i class="bx bx-file-blank"></i> <span>Skills</span></a></li>
-        <li><a href="#resume"><i class="bx bx-book-content"></i> <span>Education</span></a></li>
-        <li><a href="#portfolio"><i class="bx bx-server"></i> <span>Portfolio</span></a></li>
-        <li><a href="#testimonials"><i class="bx bx-server"></i> <span>Reviews</span></a></li>
+  <!-- ===== Nav ===== -->
+  <header class="nav">
+    <a class="nav__brand" href="#top" aria-label="Sabih Ali, back to top">
+      <span class="mono-mark">SA</span>
+    </a>
+    <nav aria-label="Primary">
+      <ul class="nav__links">
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#work">Work</a></li>
+        <li><a href="#stack">Stack</a></li>
+        <li><a href="#kind-words">Reviews</a></li>
       </ul>
-    </nav><!-- .nav-menu -->
-
-  </header><!-- End Header -->
-
-  <!-- ======= Hero Section ======= -->
-  <section id="hero" class="d-flex flex-column justify-content-center">
-    <div class="container text-center" data-aos="zoom-in" data-aos-delay="100">
-      <h1>Sabih Ali</h1>
-      <p>I'm a <span class="typed" data-typed-items="Developer, Freelancer"></span></p>
-      <a class="btn btn-primary mt-3" href="https://docs.google.com/document/d/1QmWbS5f_5HFOEGUioBYokiLj8DqgYFaw5_dRV0TxCGw/edit?usp=sharing" target="_blank">View Resume</a>
-      <div class="text-center mt-3">
-<a href="https://www.linkedin.com/in/sabih-ali/" target="_blank"><i class="bx bxl-linkedin"></i></a>
-<!--         <a href="https://www.upwork.com/freelancers/~01a90d1099d3bde19a?mp_source=share"  target="_blank">    <i class="bx bxl-upwork"></i></a> -->
-
-</div>
-    </div>
-  </section><!-- End Hero -->
+    </nav>
+    <a class="btn btn--sm btn--accent" href="#contact">Let’s talk</a>
+  </header>
 
   <main id="main">
 
+    <!-- ===== Hero ===== -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero__glow" aria-hidden="true"></div>
+      <div class="hero__grid" aria-hidden="true"></div>
 
-    <!-- ======= Skills Section ======= -->
-    <section id="skills" class="skills section-bg">
-      <div class="container" data-aos="fade-up">
+      <div class="wrap hero__inner">
+        <p class="eyebrow reveal"><span class="dot"></span> Frontend Developer · Karachi, Pakistan · Working remotely worldwide</p>
 
-        <div class="section-title">
-          <h2>Skills</h2>
-          <!-- <p>Magnam dolores commodi suscipit. Necessitatibus eius consequatur ex aliquid fuga eum quidem. Sit sint consectetur velit. Quisquam quos quisquam cupiditate. Et nemo qui impedit suscipit alias ea. Quia fugiat sit in iste officiis commodi quidem hic quas.</p> -->
+        <h1 id="hero-title" class="hero__title reveal">
+          I build interfaces<br>
+          for <em class="serif">real</em> <span class="rotator" aria-live="polite"><span class="rotator__word">products.</span></span>
+        </h1>
+
+        <p class="hero__lede reveal">
+          I’m Sabih, a self-taught frontend developer with 7+ years of shipping web apps,
+          admin dashboards and eCommerce platforms. I work in React, Next.js, Vue and React Native,
+          and I use AI-assisted workflows to move fast without letting code quality slip.
+        </p>
+
+        <div class="hero__cta reveal">
+          <a class="btn btn--accent" href="#work">See my work <span aria-hidden="true">→</span></a>
+          <a class="btn btn--ghost" href="https://www.linkedin.com/in/sabih-ali/" target="_blank" rel="noopener noreferrer">
+            <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path fill="currentColor" d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg>
+            LinkedIn
+          </a>
         </div>
 
-        <div class="row skills-content">
-
-          <div class="col-lg-6">
-
-            <div class="progress">
-              <span class="skill">HTML5<i class="val">95%</i></span>
-              <div class="progress-bar-wrap">
-                <div class="progress-bar" role="progressbar" aria-valuenow="100" aria-valuemin="0" aria-valuemax="100"></div>
-              </div>
-            </div>
-
-            <div class="progress">
-              <span class="skill">CSS3/SCSS<i class="val">95%</i></span>
-              <div class="progress-bar-wrap">
-                <div class="progress-bar" role="progressbar" aria-valuenow="90" aria-valuemin="0" aria-valuemax="100"></div>
-              </div>
-            </div>
-
-            <div class="progress">
-              <span class="skill">BootStrap / ReactStrap<i class="val">90%</i></span>
-              <div class="progress-bar-wrap">
-                <div class="progress-bar" role="progressbar" aria-valuenow="75" aria-valuemin="0" aria-valuemax="100"></div>
-              </div>
-            </div>
-
-          </div>
-
-          <div class="col-lg-6">
-            
-            <div class="progress">
-              <span class="skill">Vue / Vuetify<i class="val">50%</i></span>
-              <div class="progress-bar-wrap">
-                <div class="progress-bar" role="progressbar" aria-valuenow="90" aria-valuemin="0" aria-valuemax="100"></div>
-              </div>
-            </div>
-
-            <div class="progress">
-              <span class="skill">React/Next Js/React Native<i class="val">70%</i></span>
-              <div class="progress-bar-wrap">
-                <div class="progress-bar" role="progressbar" aria-valuenow="55" aria-valuemin="0" aria-valuemax="100"></div>
-              </div>
-            </div>
-            
-            <div class="progress">
-              <span class="skill">Wordpress<i class="val">80%</i></span>
-              <div class="progress-bar-wrap">
-                <div class="progress-bar" role="progressbar" aria-valuenow="75" aria-valuemin="0" aria-valuemax="100"></div>
-              </div>
-            </div>
-            
-          </div>
-
-        </div>
-
+        <dl class="stats reveal">
+          <div><dt>Years shipping</dt><dd>7+</dd></div>
+          <div><dt>Teams &amp; companies</dt><dd>6</dd></div>
+          <div><dt>Frameworks in production</dt><dd>4</dd></div>
+          <div><dt>Currently</dt><dd class="stats__text">Co-founder, DInvoices</dd></div>
+        </dl>
       </div>
-    </section><!-- End Skills Section -->
 
-    <!-- ======= Resume Section ======= -->
-    <section id="resume" class="resume">
-      <div class="container" data-aos="fade-up">
-
-        <div class="section-title">
-          <h2>Education</h2>
+      <div class="marquee" aria-label="Technologies I work with">
+        <div class="marquee__track">
+          <span>React</span><span>Next.js</span><span>TypeScript</span><span>Vue</span><span>React Native</span><span>Tailwind CSS</span><span>JavaScript</span><span>WordPress</span><span>SASS</span><span>AI-assisted dev</span>
+          <span aria-hidden="true">React</span><span aria-hidden="true">Next.js</span><span aria-hidden="true">TypeScript</span><span aria-hidden="true">Vue</span><span aria-hidden="true">React Native</span><span aria-hidden="true">Tailwind CSS</span><span aria-hidden="true">JavaScript</span><span aria-hidden="true">WordPress</span><span aria-hidden="true">SASS</span><span aria-hidden="true">AI-assisted dev</span>
         </div>
+      </div>
+    </section>
 
-        <div class="row">
-          <div class="col-lg-6">
-            <h3 class="resume-title">Sumary</h3>
-            <div class="resume-item pb-0">
-              <h4>Sabih Ali</h4>
-              <p><em>
-                Hi, I’m Sabih, a self-taught developer with over 5+ years of experience in the software development
-industry. I specialize in front-end development across modern frameworks and platforms, including
-React.js, Next.js, Vue.js, WordPress (custom themes), and React Native. 
-</em></p>
-            </div>
+    <!-- ===== Highlights (bento) ===== -->
+    <section class="section" aria-labelledby="now-title">
+      <div class="wrap">
+        <header class="section__head reveal">
+          <p class="kicker">01 — Lately</p>
+          <h2 id="now-title">What I’ve been <em class="serif">building</em></h2>
+        </header>
 
-            <h3 class="resume-title">Education</h3>
-            
-            <div class="resume-item">
-              <h4>Intermediate in Pre-Engineering</h4>
-              <h5>2019</h5>
-              <p><em>Govt Degree College Stadium Road SRE MAJEED - Karachi</em></p>
-            </div>
+        <div class="bento">
+          <article class="card card--feature reveal">
+            <p class="tag">Healthcare · ScribeRunner</p>
+            <h3>PAPortal</h3>
+            <p>A medical and healthcare web platform built around clinical documentation workflows. I built and maintained its interfaces in Next.js, TypeScript and Tailwind, and worked on UI/UX improvements for the healthcare professionals who use it every day.</p>
+            <ul class="chips"><li>Next.js</li><li>React</li><li>TypeScript</li><li>Tailwind</li></ul>
+          </article>
 
-            <div class="resume-item">
-              <h4>High School in Computer Science</h4>
-              <h5>2016</h5>
-              <p><em>Freedom Academy EDU - Karachi</em></p>
-            </div>
-          </div>
-          <div class="col-lg-6">
-            <h3 class="resume-title">Professional Experience</h3>
-                        <div class="resume-item">
-              <h4>Frontend Developer</h4>
-              <h5>March 2024 to August 2025</h5>
-              <p><em>Bayt.com (yallamotor) - remote UAE</em></p>
+          <article class="card card--accent reveal">
+            <p class="tag">Co-founder · 2026 → now</p>
+            <h3>DInvoices</h3>
+            <p>A digital invoicing platform for retailers and businesses across Pakistan. I run operations, onboarding and client relationships, and help businesses adopt FBR-compliant e-invoicing.</p>
+          </article>
+
+          <article class="card reveal">
+            <p class="tag">Automotive · Bayt.com</p>
+            <h3>YallaMotor</h3>
+            <p>I revamped the dealer dashboard to streamline dealership workflows, and led the frontend of a full website rebuild on Next.js for performance and SEO.</p>
+          </article>
+
+          <article class="card reveal">
+            <p class="tag">Agency · BerTech LLC</p>
+            <h3>U.S. client sites</h3>
+            <p>Production websites for U.S. businesses, built in React, Next.js and WordPress, with API integrations, performance work and fully responsive layouts.</p>
+          </article>
+
+          <article class="card card--quote reveal">
+            <p class="tag">How I work</p>
+            <p class="big">AI speeds up the drafting. <em class="serif">Judgement</em> keeps it clean.</p>
+            <p>I use AI tools to explore solutions, scaffold components and debug faster, then review the output and own what ships.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Experience ===== -->
+    <section class="section section--alt" id="experience" aria-labelledby="exp-title">
+      <div class="wrap">
+        <header class="section__head reveal">
+          <p class="kicker">02 — Experience</p>
+          <h2 id="exp-title">Seven years, <em class="serif">six</em> teams</h2>
+        </header>
+
+        <ol class="timeline">
+          <li class="job reveal">
+            <div class="job__when">Feb 2026 — Present</div>
+            <div class="job__body">
+              <h3>Co-founder <span>· DInvoices</span></h3>
               <ul>
-                <li>Revamped YallaMotor’s dealer dashboard, streamlining user workflows and improving efficiency
-for dealerships.
-</li>
-                <li>Spearheading the complete overhaul of YallaMotor’s website, leveraging Next.js for improved
-performance, SEO, and scalability.</li>
-                <li>Consistently adhered to deadlines and best practices while delivering high-quality, responsive
-designs.</li>
+                <li>Manage day-to-day operations for a digital invoicing platform serving retailers and businesses across Pakistan.</li>
+                <li>Oversee client onboarding and support, helping businesses register and adopt FBR-compliant digital invoicing.</li>
+                <li>Own relationships with business owners through platform adoption.</li>
               </ul>
+              <div class="job__projects"><span class="job__label">Projects</span><a href="https://dinvoices.com/" target="_blank" rel="noopener noreferrer">dinvoices.com <span aria-hidden="true">↗</span></a></div>
             </div>
-            <div class="resume-item">
-              <h4>Frontend Developer</h4>
-              <h5>2021 to 2024</h5>
-              <p><em>Koderlabs - Karachi</em></p>
+          </li>
+
+          <li class="job reveal">
+            <div class="job__when">Sep 2025 — Nov 2026</div>
+            <div class="job__body">
+              <h3>Frontend Developer <span>· ScribeRunner</span></h3>
               <ul>
-                <li>Develop ui for complex web and mobile applications with HTML5, SASS/CSS3, React and React Native.</li>
-                <li>Create and style react components.</li>
-                <li>Monitor trends in UI development and advocate technology standards and best practices.</li>
+                <li>Developed and maintained PAPortal, a medical/healthcare web platform.</li>
+                <li>Built responsive interfaces with React, Next.js, TypeScript and Tailwind CSS around medical documentation workflows.</li>
+                <li>Used AI-assisted development to speed up features, debugging and product iteration.</li>
               </ul>
+              <ul class="chips chips--sm"><li>Next.js</li><li>TypeScript</li><li>Tailwind</li></ul>
+              <div class="job__projects"><span class="job__label">Projects</span><span>PAPortal (sign-in only)</span></div>
             </div>
-            <div class="resume-item">
-              <h4>Frontend Developer</h4>
-              <h5>2019 to 2021</h5>
-              <p><em>Kingdom Vision - Karachi</em></p>
+          </li>
+
+          <li class="job reveal">
+            <div class="job__when">Sep 2025 — Sep 2026</div>
+            <div class="job__body">
+              <h3>Frontend Developer <span>· BerTech LLC</span></h3>
               <ul>
-                <li>Build websites using WordPress.</li>
-                <li>Created custom themes using ACF and designed online stores using Woocommerce.</li>
-                <li>Maintain and improve websites.</li>
-                <li>Optimized websites for maximum speed (90+ desktop score).</li>
-                <li>Supervised and trained 2-4 WordPress developer interns in theme development.</li>
+                <li>Built production-ready websites for U.S.-based businesses and organizations.</li>
+                <li>Turned designs and business requirements into working interfaces across many client projects.</li>
+                <li>Integrated APIs, optimized frontend performance, and built responsive layouts for desktop, tablet and mobile.</li>
               </ul>
+              <ul class="chips chips--sm"><li>React</li><li>Next.js</li><li>WordPress</li></ul>
+              <div class="job__projects"><span class="job__label">Projects</span><a href="https://www.buoyit.com/" target="_blank" rel="noopener noreferrer">BuoyIT <span aria-hidden="true">↗</span></a><a href="https://onboarding.joinmygig.com/get-started" target="_blank" rel="noopener noreferrer">MyGig Onboarding <span aria-hidden="true">↗</span></a><a href="https://www.myharborshield.com/" target="_blank" rel="noopener noreferrer">Harbor Shield <span aria-hidden="true">↗</span></a><a href="https://www.anchoraccounting.net/" target="_blank" rel="noopener noreferrer">Anchor Accounting <span aria-hidden="true">↗</span></a><a href="https://www.thalhimermultifamily.com/" target="_blank" rel="noopener noreferrer">Thalhimer Multifamily <span aria-hidden="true">↗</span></a><a href="https://kenbridge.com/" target="_blank" rel="noopener noreferrer">Kenbridge Construction <span aria-hidden="true">↗</span></a></div>
             </div>
+          </li>
 
-            <h3 class="resume-title">Certifications</h3>
-            <div class="resume-item">
-              <h4>Diploma In Advanced WEB Development</h4>
-              <h5>2017 - 2017</h5>
-              <p><em>Computer Collegiate - Karachi</em></p>
+          <li class="job reveal">
+            <div class="job__when">Mar 2024 — Aug 2025</div>
+            <div class="job__body">
+              <h3>Frontend Developer <span>· Bayt.com (YallaMotor)</span></h3>
               <ul>
-                <li>Introduction to Web Technology</li>
-                  <li>UI design with Photoshop</li>
-                  <li>Hyper Text Markup languages (HTML 5)</li>
-                  <li>Style Sheet CSS-3</li>
-                  <li>IDE Tools Dreamweaver CC</li>
-                  <li>Responsive Layout with Bootstrap</li>
+                <li>Revamped YallaMotor’s dealer dashboard to streamline workflows for dealerships.</li>
+                <li>Led the frontend of the YallaMotor website rebuild on Next.js for performance, SEO and scalability.</li>
+                <li>Delivered high-quality responsive designs on deadline.</li>
               </ul>
+              <ul class="chips chips--sm"><li>Next.js</li><li>React</li></ul>
+              <div class="job__projects"><span class="job__label">Projects</span><a href="https://www.yallamotor.com/" target="_blank" rel="noopener noreferrer">YallaMotor <span aria-hidden="true">↗</span></a><span>Dealer dashboard (sign-in only)</span></div>
             </div>
-          </div>
-        </div>
+          </li>
 
+          <li class="job reveal">
+            <div class="job__when">Apr 2021 — Mar 2024</div>
+            <div class="job__body">
+              <h3>Frontend Developer <span>· KoderLabs</span></h3>
+              <ul>
+                <li>Developed complex web admin and client portals, plus hybrid mobile apps in React and React Native.</li>
+                <li>Built and styled React component libraries.</li>
+                <li>Followed UI development trends and advocated technology standards and best practices.</li>
+              </ul>
+              <ul class="chips chips--sm"><li>React</li><li>React Native</li><li>Vue</li></ul>
+              <div class="job__projects"><span class="job__label">Projects</span><a href="https://swiftsales.io/" target="_blank" rel="noopener noreferrer">SwiftSales <span aria-hidden="true">↗</span></a><a href="https://davincivaporizer.com/" target="_blank" rel="noopener noreferrer">DaVinci <span aria-hidden="true">↗</span></a><span>Upscend LMS (formerly Lofty)</span><span>FRNZ social app &amp; admin</span><span>Oasis Portal (school LMS)</span><span>Gyft admin portal</span><span>Tinkermoon app &amp; website</span></div>
+            </div>
+          </li>
+
+          <li class="job reveal">
+            <div class="job__when">Jun 2019 — Apr 2021</div>
+            <div class="job__body">
+              <h3>Frontend Developer <span>· Kingdom Vision</span></h3>
+              <ul>
+                <li>Built custom WordPress themes with ACF, and online stores with WooCommerce.</li>
+                <li>Optimized sites for speed (90+ desktop performance score).</li>
+                <li>Supervised and trained 2–4 WordPress developer interns in theme development.</li>
+              </ul>
+              <ul class="chips chips--sm"><li>WordPress</li><li>WooCommerce</li><li>ACF</li></ul>
+              <div class="job__projects"><span class="job__label">Projects</span><a href="https://xepos.co.uk/" target="_blank" rel="noopener noreferrer">XEPOS <span aria-hidden="true">↗</span></a><a href="https://cruisecroatia.com/" target="_blank" rel="noopener noreferrer">Cruise Croatia <span aria-hidden="true">↗</span></a><a href="https://bozmd.com/" target="_blank" rel="noopener noreferrer">Dr. Boz <span aria-hidden="true">↗</span></a><a href="https://ccna.ie/" target="_blank" rel="noopener noreferrer">CCNA.ie <span aria-hidden="true">↗</span></a><span>Session Media</span><span>Consumer Product Events</span><span>Police News</span><span>Twisted Tape (CALGAVIN)</span></div>
+            </div>
+          </li>
+        </ol>
       </div>
-    </section><!-- End Resume Section -->
+    </section>
 
-    <!-- ======= Portfolio Section ======= -->
-    <section id="portfolio" class="portfolio section-bg">
-      <div class="container" data-aos="fade-up">
+    <!-- ===== Work ===== -->
+    <section class="section" id="work" aria-labelledby="work-title">
+      <div class="wrap">
+        <header class="section__head section__head--row reveal">
+          <div>
+            <p class="kicker">03 — Selected work</p>
+            <h2 id="work-title">Things I’ve <em class="serif">shipped</em></h2>
+          </div>
+          <div class="filters" role="group" aria-label="Filter projects by company">
+            <button class="filter is-active" data-filter="all" aria-pressed="true">All</button>
+            <button class="filter" data-filter="dinvoices" aria-pressed="false">DInvoices</button>
+            <button class="filter" data-filter="bertech" aria-pressed="false">BerTech</button>
+            <button class="filter" data-filter="bayt" aria-pressed="false">Bayt.com</button>
+            <button class="filter" data-filter="koderlabs" aria-pressed="false">KoderLabs</button>
+            <button class="filter" data-filter="kingdom" aria-pressed="false">Kingdom Vision</button>
+            <button class="filter" data-filter="freelance" aria-pressed="false">Freelance</button>
+          </div>
+        </header>
 
-        <div class="section-title">
-          <h2>Portfolio</h2>
-          <!-- <p>Magnam dolores commodi suscipit. Necessitatibus eius consequatur ex aliquid fuga eum quidem. Sit sint consectetur velit. Quisquam quos quisquam cupiditate. Et nemo qui impedit suscipit alias ea. Quia fugiat sit in iste officiis commodi quidem hic quas.</p> -->
+        <div class="projects">
+
+          <!-- DInvoices -->
+          <article class="project project--wide reveal" data-cat="dinvoices" data-wide
+            data-title="DInvoices — FBR digital invoicing" data-url="https://dinvoices.com/"
+            data-gallery="assets/img/work/dinvoices.jpg|assets/img/work/dinvoices-full.jpg">
+            <button class="project__open" type="button" aria-label="Open DInvoices screenshots">
+              <span class="project__media"><img src="assets/img/work/dinvoices.jpg" alt="DInvoices homepage: FBR digital invoicing for Pakistani businesses" loading="lazy"></span>
+              <span class="project__meta">
+                <span class="project__co">DInvoices · Co-founder</span>
+                <span class="project__title">DInvoices</span>
+                <span class="project__desc">FBR-compliant digital invoicing for Pakistani retailers and businesses: create, validate and post sales tax invoices.</span>
+                <span class="project__tags">SaaS</span>
+              </span>
+            </button>
+            <a class="project__visit" href="https://dinvoices.com/" target="_blank" rel="noopener noreferrer">Live ↗</a>
+          </article>
+
+          <!-- Bayt.com -->
+          <article class="project project--wide reveal" data-cat="bayt" data-wide
+            data-title="YallaMotor" data-url="https://www.yallamotor.com/"
+            data-gallery="assets/img/work/yallamotor.jpg">
+            <button class="project__open" type="button" aria-label="Open YallaMotor screenshot">
+              <span class="project__media"><img src="assets/img/work/yallamotor.jpg" alt="YallaMotor UAE homepage with AI car search" loading="lazy"></span>
+              <span class="project__meta">
+                <span class="project__co">Bayt.com</span>
+                <span class="project__title">YallaMotor</span>
+                <span class="project__desc">Car marketplace across 7 Middle East markets</span>
+                <span class="project__tags">Next.js · React</span>
+              </span>
+            </button>
+            <a class="project__visit" href="https://www.yallamotor.com/" target="_blank" rel="noopener noreferrer">Live ↗</a>
+          </article>
+
+          <!-- BerTech -->
+          <article class="project reveal" data-cat="bertech"
+            data-title="BuoyIT" data-url="https://www.buoyit.com/"
+            data-gallery="assets/img/work/buoyit.jpg|assets/img/work/buoyit-full.jpg">
+            <button class="project__open" type="button" aria-label="Open BuoyIT screenshots">
+              <span class="project__media"><img src="assets/img/work/buoyit.jpg" alt="BuoyIT managed IT services homepage" loading="lazy"></span>
+              <span class="project__meta">
+                <span class="project__co">BerTech LLC</span>
+                <span class="project__title">BuoyIT</span>
+                <span class="project__desc">Managed IT and security for small businesses</span>
+                <span class="project__tags">Next.js</span>
+              </span>
+            </button>
+            <a class="project__visit" href="https://www.buoyit.com/" target="_blank" rel="noopener noreferrer">Live ↗</a>
+          </article>
+
+          <article class="project reveal" data-cat="bertech"
+            data-title="MyGig onboarding" data-url="https://onboarding.joinmygig.com/get-started"
+            data-gallery="assets/img/work/joinmygig.jpg">
+            <button class="project__open" type="button" aria-label="Open MyGig onboarding screenshot">
+              <span class="project__media"><img src="assets/img/work/joinmygig.jpg" alt="MyGig six-step professional onboarding flow" loading="lazy"></span>
+              <span class="project__meta">
+                <span class="project__co">BerTech LLC</span>
+                <span class="project__title">MyGig Onboarding</span>
+                <span class="project__desc">Six-step onboarding flow for gig professionals</span>
+                <span class="project__tags">Web app · Multi-step form</span>
+              </span>
+            </button>
+            <a class="project__visit" href="https://onboarding.joinmygig.com/get-started" target="_blank" rel="noopener noreferrer">Live ↗</a>
+          </article>
+
+          <article class="project reveal" data-cat="bertech"
+            data-title="Harbor Shield" data-url="https://www.myharborshield.com/"
+            data-gallery="assets/img/work/harborshield.jpg|assets/img/work/harborshield-full.jpg">
+            <button class="project__open" type="button" aria-label="Open Harbor Shield screenshots">
+              <span class="project__media"><img src="assets/img/work/harborshield.jpg" alt="Harbor Shield IRS audit defense homepage" loading="lazy"></span>
+              <span class="project__meta">
+                <span class="project__co">BerTech LLC</span>
+                <span class="project__title">Harbor Shield</span>
+                <span class="project__desc">IRS audit defense coverage for tax credits</span>
+                <span class="project__tags">Webflow</span>
+              </span>
+            </button>
+            <a class="project__visit" href="https://www.myharborshield.com/" target="_blank" rel="noopener noreferrer">Live ↗</a>
+          </article>
+
+          <article class="project reveal" data-cat="bertech"
+            data-title="Anchor Accounting Services" data-url="https://www.anchoraccounting.net/"
+            data-gallery="assets/img/work/anchor.jpg|assets/img/work/anchor-full.jpg">
+            <button class="project__open" type="button" aria-label="Open Anchor Accounting screenshots">
+              <span class="project__media"><img src="assets/img/work/anchor.jpg" alt="Anchor Accounting Services tax credit recovery homepage" loading="lazy"></span>
+              <span class="project__meta">
+                <span class="project__co">BerTech LLC</span>
+                <span class="project__title">Anchor Accounting</span>
+                <span class="project__desc">Tax credit and refund recovery for small businesses</span>
+                <span class="project__tags">Webflow</span>
+              </span>
+            </button>
+            <a class="project__visit" href="https://www.anchoraccounting.net/" target="_blank" rel="noopener noreferrer">Live ↗</a>
+          </article>
+
+          <article class="project reveal" data-cat="bertech"
+            data-title="Thalhimer Multifamily" data-url="https://www.thalhimermultifamily.com/"
+            data-gallery="assets/img/work/thalhimer.jpg|assets/img/work/thalhimer-full.jpg">
+            <button class="project__open" type="button" aria-label="Open Thalhimer Multifamily screenshots">
+              <span class="project__media"><img src="assets/img/work/thalhimer.jpg" alt="Thalhimer Multifamily homepage: Creating communities with purpose" loading="lazy"></span>
+              <span class="project__meta">
+                <span class="project__co">BerTech LLC</span>
+                <span class="project__title">Thalhimer Multifamily</span>
+                <span class="project__desc">Property management across Virginia and North Carolina</span>
+                <span class="project__tags">WordPress · Custom theme</span>
+              </span>
+            </button>
+            <a class="project__visit" href="https://www.thalhimermultifamily.com/" target="_blank" rel="noopener noreferrer">Live ↗</a>
+          </article>
+
+          <article class="project reveal" data-cat="bertech"
+            data-title="Kenbridge Construction" data-url="https://kenbridge.com/"
+            data-gallery="assets/img/work/kenbridge.jpg|assets/img/work/kenbridge-full.jpg">
+            <button class="project__open" type="button" aria-label="Open Kenbridge Construction screenshots">
+              <span class="project__media"><img src="assets/img/work/kenbridge.jpg" alt="Kenbridge Construction homepage" loading="lazy"></span>
+              <span class="project__meta">
+                <span class="project__co">BerTech LLC</span>
+                <span class="project__title">Kenbridge Construction</span>
+                <span class="project__desc">Commercial contractor with portfolio and case studies</span>
+                <span class="project__tags">WordPress · Custom theme</span>
+              </span>
+            </button>
+            <a class="project__visit" href="https://kenbridge.com/" target="_blank" rel="noopener noreferrer">Live ↗</a>
+          </article>
+
+          <!-- KoderLabs -->
+          <article class="project reveal" data-cat="koderlabs"
+            data-title="Tinkermoon — clinic app"
+            data-gallery="assets/img/portfolio/tinkermoon-mob-home.jpg|assets/img/portfolio/tinkermoon-mob-appointments.jpg|assets/img/portfolio/tinkermoon-mob-appointment-single.jpg|assets/img/portfolio/tinkermoon-mob-reward.jpg|assets/img/portfolio/tinkermoon-mob-settings.jpg|assets/img/portfolio/tinkermoon-mob-success.jpg">
+            <button class="project__open" type="button" aria-label="Open Tinkermoon app screenshots">
+              <span class="project__media"><img src="assets/img/portfolio/tinkermoon-mob-cover.jpg" alt="Tinkermoon mobile app screens" loading="lazy"></span>
+              <span class="project__meta">
+                <span class="project__co">KoderLabs</span>
+                <span class="project__title">Tinkermoon App</span>
+                <span class="project__desc">Appointments and rewards for a Dubai clinic</span>
+                <span class="project__tags">React Native</span>
+              </span>
+              <span class="project__count">6 screens</span>
+            </button>
+          </article>
+
+          <article class="project reveal" data-cat="koderlabs"
+            data-title="Tinkermoon — website"
+            data-gallery="assets/img/portfolio/tinkermoon.png">
+            <button class="project__open" type="button" aria-label="Open Tinkermoon website screenshot">
+              <span class="project__media"><img src="assets/img/portfolio/tinkermoon-cover.png" alt="Tinkermoon clinic website homepage" loading="lazy"></span>
+              <span class="project__meta">
+                <span class="project__co">KoderLabs</span>
+                <span class="project__title">Tinkermoon Web</span>
+                <span class="project__desc">Aesthetic clinic website</span>
+                <span class="project__tags">Website</span>
+              </span>
+            </button>
+          </article>
+
+          <article class="project project--wide reveal" data-cat="koderlabs" data-wide
+            data-title="Upscend LMS (formerly Lofty) — admin &amp; instructor portals"
+            data-gallery="assets/img/portfolio/lfty-admin.png|assets/img/portfolio/lofty-listings.png|assets/img/portfolio/loft-settings.png|assets/img/portfolio/lfty-instructor.png|assets/img/portfolio/lfty-instructor-course.png">
+            <button class="project__open" type="button" aria-label="Open Upscend LMS screenshots">
+              <span class="project__media"><img src="assets/img/portfolio/lfty-admin.png" alt="Upscend LMS admin dashboard with course, teacher and student totals" loading="lazy"></span>
+              <span class="project__meta">
+                <span class="project__co">KoderLabs</span>
+                <span class="project__title">Upscend LMS</span>
+                <span class="project__desc">Learning platform admin and instructor portals (formerly Lofty)</span>
+                <span class="project__tags">Vue · Next.js · Dashboard</span>
+              </span>
+              <span class="project__count">5 screens</span>
+            </button>
+          </article>
+
+          <article class="project project--wide reveal" data-cat="koderlabs" data-wide
+            data-title="SwiftSales" data-url="https://swiftsales.io/"
+            data-gallery="assets/img/work/swiftsales.jpg|assets/img/work/swiftsales-full.jpg">
+            <button class="project__open" type="button" aria-label="Open SwiftSales screenshots">
+              <span class="project__media"><img src="assets/img/work/swiftsales.jpg" alt="SwiftSales AI-powered sales platform homepage" loading="lazy"></span>
+              <span class="project__meta">
+                <span class="project__co">KoderLabs</span>
+                <span class="project__title">SwiftSales</span>
+                <span class="project__desc">AI-powered sales platform: call analysis, CRM, contracts and invoicing.</span>
+                <span class="project__tags">SaaS · CRM</span>
+              </span>
+            </button>
+            <a class="project__visit" href="https://swiftsales.io/" target="_blank" rel="noopener noreferrer">Live ↗</a>
+          </article>
+
+          <article class="project reveal" data-cat="koderlabs"
+            data-title="DaVinci" data-url="https://davincivaporizer.com/"
+            data-gallery="assets/img/work/davinci.jpg|assets/img/work/davinci-full.jpg">
+            <button class="project__open" type="button" aria-label="Open DaVinci screenshots">
+              <span class="project__media"><img src="assets/img/work/davinci.jpg" alt="DaVinci vaporizer store homepage" loading="lazy"></span>
+              <span class="project__meta">
+                <span class="project__co">KoderLabs</span>
+                <span class="project__title">DaVinci</span>
+                <span class="project__desc">eCommerce store for a premium device brand</span>
+                <span class="project__tags">eCommerce</span>
+              </span>
+            </button>
+            <a class="project__visit" href="https://davincivaporizer.com/" target="_blank" rel="noopener noreferrer">Live ↗</a>
+          </article>
+
+          <!-- Kingdom Vision -->
+          <article class="project reveal" data-cat="kingdom"
+            data-title="XEPOS" data-url="https://xepos.co.uk/"
+            data-gallery="assets/img/work/xepos.jpg|assets/img/work/xepos-full.jpg">
+            <button class="project__open" type="button" aria-label="Open XEPOS screenshots">
+              <span class="project__media"><img src="assets/img/work/xepos.jpg" alt="XEPOS EPOS till systems homepage" loading="lazy"></span>
+              <span class="project__meta">
+                <span class="project__co">Kingdom Vision</span>
+                <span class="project__title">XEPOS</span>
+                <span class="project__desc">UK EPOS systems with store and industry pages</span>
+                <span class="project__tags">WordPress</span>
+              </span>
+            </button>
+            <a class="project__visit" href="https://xepos.co.uk/" target="_blank" rel="noopener noreferrer">Live ↗</a>
+          </article>
+
+          <article class="project reveal" data-cat="kingdom"
+            data-title="Cruise Croatia" data-url="https://cruisecroatia.com/"
+            data-gallery="assets/img/work/cruise.jpg|assets/img/work/cruise-full.jpg">
+            <button class="project__open" type="button" aria-label="Open Cruise Croatia screenshots">
+              <span class="project__media"><img src="assets/img/work/cruise.jpg" alt="Cruise Croatia homepage" loading="lazy"></span>
+              <span class="project__meta">
+                <span class="project__co">Kingdom Vision</span>
+                <span class="project__title">Cruise Croatia</span>
+                <span class="project__desc">Small-ship cruise listings with filters and currencies</span>
+                <span class="project__tags">WordPress</span>
+              </span>
+            </button>
+            <a class="project__visit" href="https://cruisecroatia.com/" target="_blank" rel="noopener noreferrer">Live ↗</a>
+          </article>
+
+          <article class="project reveal" data-cat="kingdom"
+            data-title="Dr. Boz" data-url="https://bozmd.com/"
+            data-gallery="assets/img/work/bozmd.jpg|assets/img/work/bozmd-full.jpg">
+            <button class="project__open" type="button" aria-label="Open Dr. Boz screenshots">
+              <span class="project__media"><img src="assets/img/work/bozmd.jpg" alt="Dr. Boz keto health website homepage" loading="lazy"></span>
+              <span class="project__meta">
+                <span class="project__co">Kingdom Vision</span>
+                <span class="project__title">Dr. Boz</span>
+                <span class="project__desc">Health brand with shop, courses and affiliates</span>
+                <span class="project__tags">WordPress · WooCommerce</span>
+              </span>
+            </button>
+            <a class="project__visit" href="https://bozmd.com/" target="_blank" rel="noopener noreferrer">Live ↗</a>
+          </article>
+
+          <article class="project reveal" data-cat="kingdom"
+            data-title="CCNA.ie" data-url="https://ccna.ie/"
+            data-gallery="assets/img/work/ccna.jpg|assets/img/work/ccna-full.jpg">
+            <button class="project__open" type="button" aria-label="Open CCNA.ie screenshots">
+              <span class="project__media"><img src="assets/img/work/ccna.jpg" alt="CCNA.ie Cisco training homepage" loading="lazy"></span>
+              <span class="project__meta">
+                <span class="project__co">Kingdom Vision</span>
+                <span class="project__title">CCNA.ie</span>
+                <span class="project__desc">Cisco CCNA training and bootcamps in Dublin</span>
+                <span class="project__tags">WordPress</span>
+              </span>
+            </button>
+            <a class="project__visit" href="https://ccna.ie/" target="_blank" rel="noopener noreferrer">Live ↗</a>
+          </article>
+
+          <article class="project reveal" data-cat="kingdom"
+            data-title="Session Media"
+            data-gallery="assets/img/portfolio/sm-single.png|assets/img/portfolio/sm-library.png|assets/img/portfolio/sm-login.png">
+            <button class="project__open" type="button" aria-label="Open Session Media screenshots">
+              <span class="project__media"><img src="assets/img/portfolio/sm-single-cover.png" alt="Session Media artist page with video sessions" loading="lazy"></span>
+              <span class="project__meta">
+                <span class="project__co">Kingdom Vision</span>
+                <span class="project__title">Session Media</span>
+                <span class="project__desc">Subscription video sessions with artists</span>
+                <span class="project__tags">WordPress</span>
+              </span>
+              <span class="project__count">3 screens</span>
+            </button>
+          </article>
+
+
+          <article class="project reveal" data-cat="kingdom"
+            data-title="Consumer Product Events"
+            data-gallery="assets/img/portfolio/cpe.png|assets/img/portfolio/cpe-blog.png">
+            <button class="project__open" type="button" aria-label="Open Consumer Product Events screenshots">
+              <span class="project__media"><img src="assets/img/portfolio/cpe-cover.png" alt="Consumer Product Events website" loading="lazy"></span>
+              <span class="project__meta">
+                <span class="project__co">Kingdom Vision</span>
+                <span class="project__title">Consumer Product Events</span>
+                <span class="project__desc">Events company site with blog</span>
+                <span class="project__tags">WordPress</span>
+              </span>
+            </button>
+          </article>
+
+
+          <article class="project reveal" data-cat="kingdom"
+            data-title="Police News"
+            data-gallery="assets/img/portfolio/police-news.png">
+            <button class="project__open" type="button" aria-label="Open Police News screenshot">
+              <span class="project__media"><img src="assets/img/portfolio/police-news-cover.png" alt="Police News website" loading="lazy"></span>
+              <span class="project__meta">
+                <span class="project__co">Kingdom Vision</span>
+                <span class="project__title">Police News</span>
+                <span class="project__desc">News and publishing site</span>
+                <span class="project__tags">WordPress</span>
+              </span>
+            </button>
+          </article>
+
+          <!-- Freelance / earlier (hidden under "Show more" in the All view) -->
+
+          <article class="project project--more reveal" data-cat="freelance"
+            data-title="Law Office of Thai Nguyen"
+            data-gallery="assets/img/portfolio/thai.png">
+            <button class="project__open" type="button" aria-label="Open Law Office of Thai Nguyen screenshot">
+              <span class="project__media"><img src="assets/img/portfolio/thai-cover-sm.png" alt="Law Office of Thai Nguyen website" loading="lazy"></span>
+              <span class="project__meta">
+                <span class="project__co">Freelance</span>
+                <span class="project__title">Law of Thai Nguyen</span>
+                <span class="project__desc">Law firm website</span>
+                <span class="project__tags">WordPress</span>
+              </span>
+            </button>
+          </article>
+
+          <article class="project project--more reveal" data-cat="freelance"
+            data-title="Guitar Your Day"
+            data-gallery="assets/img/portfolio/gyd.png">
+            <button class="project__open" type="button" aria-label="Open Guitar Your Day screenshot">
+              <span class="project__media"><img src="assets/img/portfolio/gyd.png" alt="Guitar Your Day website" loading="lazy"></span>
+              <span class="project__meta">
+                <span class="project__co">Freelance</span>
+                <span class="project__title">Guitar Your Day</span>
+                <span class="project__desc">Music lessons site</span>
+                <span class="project__tags">WordPress</span>
+              </span>
+            </button>
+          </article>
+
+          <article class="project project--more reveal" data-cat="freelance"
+            data-title="Vivipet"
+            data-gallery="assets/img/portfolio/vivipet.png">
+            <button class="project__open" type="button" aria-label="Open Vivipet screenshot">
+              <span class="project__media"><img src="assets/img/portfolio/vivipet-cover.jpg" alt="Vivipet pet store template" loading="lazy"></span>
+              <span class="project__meta">
+                <span class="project__co">Freelance</span>
+                <span class="project__title">Vivipet</span>
+                <span class="project__desc">Pet store template</span>
+                <span class="project__tags">HTML · CSS</span>
+              </span>
+            </button>
+          </article>
         </div>
 
-        <div class="row">
-          <div class="col-lg-12 d-flex justify-content-center" data-aos="fade-up" data-aos-delay="100">
-            <ul id="portfolio-flters">
-              <li data-filter="*" class="filter-active">All</li>
-              <li data-filter=".filter-wp">Wordpress</li>
-              <li data-filter=".filter-html">Html Templates</li>
-              <li data-filter=".filter-email">Email Signature</li>
-              <li data-filter=".filter-webapp">Web Apps</li>
-               <li data-filter=".filter-mobapp">Mobile Apps</li>
-            </ul>
-          </div>
+        <div class="projects__more">
+          <button class="btn btn--ghost" type="button" id="show-more">Show earlier freelance work <span aria-hidden="true">↓</span></button>
         </div>
 
-        <div class="row portfolio-container" data-aos="fade-up" data-aos-delay="200">
-
-          <div class="col-lg-4 col-md-6 portfolio-item filter-wp">
-            <div class="portfolio-wrap">
-              <img src="assets/img/portfolio/sm-single-cover.png" class="img-fluid" alt="">
-              <div class="portfolio-info">
-                <h4>Wordpress</h4>
-                <p>Session Media</p>
-                <div class="portfolio-links">
-                  <a href="assets/img/portfolio/sm-single.png" data-gall="portfolioGallery" class="venobox" title="App 1"><i class="bx bx-plus"></i></a>
-                  <!-- <a href="portfolio-details.html" data-gall="portfolioDetailsGallery" data-vbtype="iframe" class="venobox" title="Portfolio Details"><i class="bx bx-link"></i></a> -->
-                </div>
-              </div>
-            </div>
-          </div>
-
-          <div class="col-lg-4 col-md-6 portfolio-item filter-wp">
-            <div class="portfolio-wrap">
-              <img src="assets/img/portfolio/ccna-cover.png" class="img-fluid" alt="">
-              <div class="portfolio-info">
-                <h4>Wordpress</h4>
-                <p>CCNA</p>
-                <div class="portfolio-links">
-                  <a href="assets/img/portfolio/ccna.png" data-gall="portfolioGallery" class="venobox" title="Web 3"><i class="bx bx-plus"></i></a>
-                </div>
-              </div>
-            </div>
-          </div>
-          
-          <div class="col-lg-4 col-md-6 portfolio-item filter-wp">
-            <div class="portfolio-wrap">
-              <img src="assets/img/portfolio/tinkermoon-mob-cover.jpg" class="img-fluid" alt="">
-              <div class="portfolio-info">
-                <h4>React Native</h4>
-                <p>Tinkermoon</p>
-                <div class="portfolio-links">
-                  <a href="assets/img/portfolio/tinkermoon-mob-home.jpg" data-gall="portfolioGallery" class="venobox" title="Web 3"><i class="bx bx-plus"></i></a>
-                </div>
-              </div>
-            </div>
-          </div>
-          
-          <div class="col-lg-4 col-md-6 portfolio-item filter-wp">
-            <div class="portfolio-wrap">
-              <img src="assets/img/portfolio/tinkermoon-cover.png" class="img-fluid" alt="">
-              <div class="portfolio-info">
-                <h4>Wordpress</h4>
-                <p>CCNA</p>
-                <div class="portfolio-links">
-                  <a href="assets/img/portfolio/tinkermoon.png" data-gall="portfolioGallery" class="venobox" title="Web 3"><i class="bx bx-plus"></i></a>
-                </div>
-              </div>
-            </div>
-          </div>
-          
-          <div class="col-lg-4 col-md-6 portfolio-item filter-webapp">
-            <div class="portfolio-wrap">
-              <img src="assets/img/portfolio/lfty-admin.png" class="img-fluid" alt="">
-              <div class="portfolio-info">
-                <h4>Vue</h4>
-                <p>Lofty</p>
-                <div class="portfolio-links">
-                  <a href="assets/img/portfolio/lfty-admin.png" data-gall="portfolioGallery" class="venobox" title="Web 3"><i class="bx bx-plus"></i></a>
-                </div>
-              </div>
-            </div>
-          </div>
-          
-          <div class="col-lg-4 col-md-6 portfolio-item filter-webapp">
-            <div class="portfolio-wrap">
-              <img src="assets/img/portfolio/lfty-instructor.png" class="img-fluid" alt="">
-              <div class="portfolio-info">
-                <h4>Next</h4>
-                <p>Lofty</p>
-                <div class="portfolio-links">
-                  <a href="assets/img/portfolio/lfty-instructor.png" data-gall="portfolioGallery" class="venobox" title="Web 3"><i class="bx bx-plus"></i></a>
-                </div>
-              </div>
-            </div>
-          </div>
-
-          <div class="col-lg-4 col-md-6 portfolio-item filter-html">
-            <div class="portfolio-wrap">
-              <img src="assets/img/portfolio/vivipet-cover.jpg" class="img-fluid" alt="">
-              <div class="portfolio-info">
-                <h4>Html Template</h4>
-                <p>Vivipet</p>
-                <div class="portfolio-links">
-                  <a href="assets/img/portfolio/vivipet.png" data-gall="portfolioGallery" class="venobox" title="App 2"><i class="bx bx-plus"></i></a>
-                </div>
-              </div>
-            </div>
-          </div>
-
-          <div class="col-lg-4 col-md-6 portfolio-item filter-html">
-            <div class="portfolio-wrap">
-              <img src="assets/img/portfolio/congrapps.png" class="img-fluid" alt="">
-              <div class="portfolio-info">
-                <h4>Html Template</h4>
-                <p>Congrapps</p>
-                <div class="portfolio-links">
-                  <a href="assets/img/portfolio/congrapps.png" data-gall="portfolioGallery" class="venobox" title="Card 2"><i class="bx bx-plus"></i></a>
-                </div>
-              </div>
-            </div>
-          </div>
-
-          <div class="col-lg-4 col-md-6 portfolio-item filter-wp">
-            <div class="portfolio-wrap">
-              <img src="assets/img/portfolio/cpe-cover.png" class="img-fluid" alt="">
-              <div class="portfolio-info">
-                <h4>WordPress</h4>
-                <p>Consumer Product Events</p>
-                <div class="portfolio-links">
-                  <a href="assets/img/portfolio/cpe.png" data-gall="portfolioGallery" class="venobox" title="Web 2"><i class="bx bx-plus"></i></a>
-                </div>
-              </div>
-            </div>
-          </div>
-
-          <div class="col-lg-4 col-md-6 portfolio-item filter-wp">
-            <div class="portfolio-wrap">
-              <img src="assets/img/portfolio/gyd.png" class="img-fluid" alt="">
-              <div class="portfolio-info">
-                <h4>WordPress</h4>
-                <p>Guitar Your Day</p>
-                <div class="portfolio-links">
-                  <a href="assets/img/portfolio/gyd.png" data-gall="portfolioGallery" class="venobox" title="App 3"><i class="bx bx-plus"></i></a>
-                </div>
-              </div>
-            </div>
-          </div>
-
-          <div class="col-lg-4 col-md-6 portfolio-item filter-wp">
-            <div class="portfolio-wrap">
-              <img src="assets/img/portfolio/police-news-cover.png" class="img-fluid" alt="">
-              <div class="portfolio-info">
-                <h4>Wordpress</h4>
-                <p>Police News</p>
-                <div class="portfolio-links">
-                  <a href="assets/img/portfolio/police-news.png" data-gall="portfolioGallery" class="venobox" title="Card 1"><i class="bx bx-plus"></i></a>
-                </div>
-              </div>
-            </div>
-          </div>
-
-          <div class="col-lg-4 col-md-6 portfolio-item filter-wp">
-            <div class="portfolio-wrap">
-              <img src="assets/img/portfolio/thai-cover-sm.png" class="img-fluid" alt="">
-              <div class="portfolio-info">
-                <h4>Wordpress</h4>
-                <p>Law Of Thai Nguyen</p>
-                <div class="portfolio-links">
-                  <a href="assets/img/portfolio/thai.png" data-gall="portfolioGallery" class="venobox" title="Card 3"><i class="bx bx-plus"></i></a>
-                </div>
-              </div>
-            </div>
-          </div>
-
-          <div class="col-lg-4 col-md-6 portfolio-item filter-email">
-            <div class="portfolio-wrap">
-              <img src="assets/img/portfolio/sign.png" class="img-fluid" alt="">
-              <div class="portfolio-info">
-                <h4>Hikinex</h4>
-                <p>Email Signature</p>
-                <div class="portfolio-links">
-                  <a href="assets/img/portfolio/sign.png" data-gall="portfolioGallery" class="venobox" title="Web 3"><i class="bx bx-plus"></i></a>
-                </div>
-              </div>
-            </div>
-          </div>
-
-        </div>
-
+        <p class="note reveal">PAPortal (ScribeRunner) and the YallaMotor dealer dashboard are sign-in-only internal tools, so they aren’t shown here. I’m happy to walk through them on a call.</p>
       </div>
-    </section><!-- End Portfolio Section -->
+    </section>
 
+    <!-- ===== Stack ===== -->
+    <section class="section section--alt" id="stack" aria-labelledby="stack-title">
+      <div class="wrap">
+        <header class="section__head reveal">
+          <p class="kicker">04 — Stack</p>
+          <h2 id="stack-title">Tools I <em class="serif">reach</em> for</h2>
+        </header>
 
-    <!-- ======= Testimonials Section ======= -->
-    <section id="testimonials" class="testimonials section-bg">
-      <div class="container" data-aos="fade-up">
-
-        <div class="section-title">
-          <h2>Testimonials</h2>
+        <div class="stack">
+          <div class="stack__group reveal">
+            <h3>Frameworks</h3>
+            <ul class="chips chips--lg"><li>React</li><li>Next.js</li><li>Vue / Vuetify</li><li>React Native</li></ul>
+          </div>
+          <div class="stack__group reveal">
+            <h3>Languages &amp; styling</h3>
+            <ul class="chips chips--lg"><li>TypeScript</li><li>JavaScript</li><li>HTML5</li><li>CSS3 / SASS</li><li>Tailwind CSS</li><li>Bootstrap / Reactstrap</li></ul>
+          </div>
+          <div class="stack__group reveal">
+            <h3>CMS &amp; commerce</h3>
+            <ul class="chips chips--lg"><li>WordPress</li><li>WooCommerce</li><li>ACF custom themes</li></ul>
+          </div>
+          <div class="stack__group reveal">
+            <h3>How I build</h3>
+            <ul class="chips chips--lg"><li>AI-assisted development</li><li>Reusable UI systems</li><li>Admin dashboards</li><li>CRUD apps</li><li>API integration</li><li>Performance</li></ul>
+          </div>
+          <div class="stack__group reveal">
+            <h3>Beyond code</h3>
+            <ul class="chips chips--lg"><li>Leadership</li><li>Ownership</li><li>Mentoring interns</li><li>Client onboarding</li><li>Problem solving</li></ul>
+          </div>
+          <div class="stack__group stack__edu reveal">
+            <h3>Education</h3>
+            <dl>
+              <div><dt>2017</dt><dd>Diploma in Advanced Web Development <span>Computer Collegiate</span></dd></div>
+              <div><dt>2019</dt><dd>FSc Pre-Engineering <span>Govt. Degree College Stadium Road</span></dd></div>
+              <div><dt>2016</dt><dd>Matric, Computer Science (A+) <span>Freedom Academy</span></dd></div>
+            </dl>
+          </div>
         </div>
+      </div>
+    </section>
 
-        <div class="owl-carousel testimonials-carousel" data-aos="zoom-in" data-aos-delay="100">
+    <!-- ===== Testimonials ===== -->
+    <section class="section" id="kind-words" aria-labelledby="kw-title">
+      <div class="wrap">
+        <header class="section__head reveal">
+          <p class="kicker">05 — Kind words</p>
+          <h2 id="kw-title">From people I’ve <em class="serif">worked</em> with</h2>
+        </header>
 
-           <div class="testimonial-item">
-            <img src="assets/img/testimonials/testimonials.png" class="testimonial-img" alt="">
-            <h3>Jason Hoover</h3>
-            <p>
-              <i class="bx bxs-quote-alt-left quote-icon-left"></i>
-              Sabih is a hard worker and knowledgeable about Bootstrap, HTML, and CSS. He's a good communicator and with his help I was able to work through a large project relatively quickly. Highly recommend!
-              <i class="bx bxs-quote-alt-right quote-icon-right"></i>
-            </p>
-          </div>
-          
-          <div class="testimonial-item">
-            <img src="assets/img/testimonials/testimonials.png" class="testimonial-img" alt="">
-            <h3>Judah Frangipane</h3>
-            <p>
-              <i class="bx bxs-quote-alt-left quote-icon-left"></i>
-              It was a pleasure to work with Sabih! He is well versed in his field, he is a quick learner in new material and completed the project to my satisfaction.
-              <i class="bx bxs-quote-alt-right quote-icon-right"></i>
-            </p>
-          </div>
-
-          <div class="testimonial-item">
-            <img src="assets/img/testimonials/testimonials.png" class="testimonial-img" alt="">
-            <h3>Louisse Dazzel</h3>
-            <p>
-              <i class="bx bxs-quote-alt-left quote-icon-left"></i>
-              Sabih is awesome! We will be hiring him again for our next projects for sure!
-              <i class="bx bxs-quote-alt-right quote-icon-right"></i>
-            </p>
-          </div>
-          
-          <div class="testimonial-item">
-            <img src="assets/img/testimonials/testimonials.png" class="testimonial-img" alt="">
-            <h3>Gabriele Di Lorenzo</h3>
-            <p>
-              <i class="bx bxs-quote-alt-left quote-icon-left"></i>
-              Sabih was quick and effective for a rush psd2html necessity we had. Code was clean and solid, will work togheter again
-              <i class="bx bxs-quote-alt-right quote-icon-right"></i>
-            </p>
-          </div>
-
+        <div class="quotes">
+          <figure class="quote reveal">
+            <blockquote>“Sabih is a hard worker and knowledgeable about Bootstrap, HTML, and CSS. He’s a good communicator and with his help I was able to work through a large project relatively quickly. Highly recommend!”</blockquote>
+            <figcaption><span class="avatar">JH</span>Jason Hoover</figcaption>
+          </figure>
+          <figure class="quote reveal">
+            <blockquote>“It was a pleasure to work with Sabih! He is well versed in his field, he is a quick learner in new material and completed the project to my satisfaction.”</blockquote>
+            <figcaption><span class="avatar">JF</span>Judah Frangipane</figcaption>
+          </figure>
+          <figure class="quote reveal">
+            <blockquote>“Sabih was quick and effective for a rush PSD-to-HTML need we had. Code was clean and solid, will work together again.”</blockquote>
+            <figcaption><span class="avatar">GL</span>Gabriele Di Lorenzo</figcaption>
+          </figure>
+          <figure class="quote reveal">
+            <blockquote>“Sabih is awesome! We will be hiring him again for our next projects for sure!”</blockquote>
+            <figcaption><span class="avatar">LD</span>Louisse Dazzel</figcaption>
+          </figure>
         </div>
-
       </div>
-    </section><!-- End Testimonials Section -->
+    </section>
 
-  </main><!-- End #main -->
+    <!-- ===== Contact ===== -->
+    <section class="contact" id="contact" aria-labelledby="contact-title">
+      <div class="wrap contact__inner reveal">
+        <p class="kicker">06 — Contact</p>
+        <h2 id="contact-title">Have something to <em class="serif">build?</em></h2>
+        <p>I’m open to frontend roles, contract work and product collaborations.</p>
+        <div class="contact__actions">
+          <a class="btn btn--accent btn--lg" href="#contact" data-email data-u="sabihali1k99" data-d="gmail.com">Email me</a>
+          <button class="btn btn--ghost btn--lg" type="button" data-copy-email data-u="sabihali1k99" data-d="gmail.com">Copy email</button>
+          <a class="btn btn--ghost btn--lg" href="https://www.linkedin.com/in/sabih-ali/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+        </div>
+      </div>
+    </section>
+  </main>
 
-  <!-- ======= Footer ======= -->
-  <footer id="footer">
-    <div class="container">
-      <div class="copyright">
-        &copy; Copyright <strong><span>MyResume</span></strong>. All Rights Reserved
-      </div>
-      <div class="credits">
-        <!-- All the links in the footer should remain intact. -->
-        <!-- You can delete the links only if you purchased the pro version. -->
-        <!-- Licensing information: [license-url] -->
-        <!-- Purchase the pro version with working PHP/AJAX contact form: https://bootstrapmade.com/free-html-bootstrap-template-my-resume/ -->
-        Designed by <a href="https://bootstrapmade.com/">BootstrapMade</a>
-      </div>
+  <footer class="footer">
+    <div class="wrap footer__inner">
+      <span>© <span id="year">2026</span> Sabih Ali</span>
+      <a href="#top">Back to top ↑</a>
     </div>
-  </footer><!-- End Footer -->
+  </footer>
 
-  <a href="#" class="back-to-top"><i class="bx bx-up-arrow-alt"></i></a>
-  <div id="preloader"></div>
+  <!-- Lightbox -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Project gallery" hidden>
+    <div class="lightbox__bar">
+      <span class="lightbox__title" id="lb-title"></span>
+      <span class="lightbox__count" id="lb-count"></span>
+      <a class="btn btn--sm btn--accent" id="lb-visit" href="#" target="_blank" rel="noopener noreferrer" hidden>Visit live site ↗</a>
+      <button class="lightbox__btn" id="lb-close" aria-label="Close gallery">✕</button>
+    </div>
+    <div class="lightbox__stage">
+      <button class="lightbox__btn lightbox__nav lightbox__nav--prev" id="lb-prev" aria-label="Previous image">←</button>
+      <img id="lb-img" alt="">
+      <button class="lightbox__btn lightbox__nav lightbox__nav--next" id="lb-next" aria-label="Next image">→</button>
+    </div>
+  </div>
 
-  <!-- Vendor JS Files -->
-  <script src="assets/vendor/jquery/jquery.min.js"></script>
-  <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
-  <script src="assets/vendor/jquery.easing/jquery.easing.min.js"></script>
-  <script src="assets/vendor/php-email-form/validate.js"></script>
-  <script src="assets/vendor/waypoints/jquery.waypoints.min.js"></script>
-  <script src="assets/vendor/counterup/counterup.min.js"></script>
-  <script src="assets/vendor/isotope-layout/isotope.pkgd.min.js"></script>
-  <script src="assets/vendor/venobox/venobox.min.js"></script>
-  <script src="assets/vendor/owl.carousel/owl.carousel.min.js"></script>
-  <script src="assets/vendor/typed.js/typed.min.js"></script>
-  <script src="assets/vendor/aos/aos.js"></script>
+  <a class="to-top" href="#top" aria-label="Back to top">↑</a>
 
-  <!-- Template Main JS File -->
-  <script src="assets/js/main.js"></script>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
+  <script src="assets/js/site.js" defer></script>
 </body>
-
 </html>
