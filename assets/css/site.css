@@ -594,5 +594,6 @@ h1, h2, h3, p, figure, blockquote, dl, dd { margin: 0; }
 
 /* ---------- Contact: personal aside ---------- */
 .contact__aside { margin-top: 28px; color: var(--dim); font-size: 15px; }
-.contact__aside a { color: var(--accent); border-bottom: 1px solid transparent; transition: border-color .2s; }
-.contact__aside a:hover { border-color: var(--accent); }
+.socials { display: flex; justify-content: center; gap: 12px; margin-top: 18px; }
+.socials a { display: grid; place-items: center; width: 44px; height: 44px; border-radius: 50%; border: 1px solid var(--line-2); color: var(--muted); transition: color .2s, border-color .2s, transform .25s var(--ease), background .2s; }
+.socials a:hover { color: var(--accent-ink); background: var(--accent); border-color: var(--accent); transform: translateY(-3px); }
