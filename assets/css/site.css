@@ -591,3 +591,8 @@ h1, h2, h3, p, figure, blockquote, dl, dd { margin: 0; }
 .quote__who span { color: var(--dim); font-size: 13px; }
 .quotes__cta { display: flex; justify-content: center; margin-top: 28px; }
 @media (max-width: 760px) { .quote--feature blockquote { font-size: 19px; } }
+
+/* ---------- Contact: personal aside ---------- */
+.contact__aside { margin-top: 28px; color: var(--dim); font-size: 15px; }
+.contact__aside a { color: var(--accent); border-bottom: 1px solid transparent; transition: border-color .2s; }
+.contact__aside a:hover { border-color: var(--accent); }
