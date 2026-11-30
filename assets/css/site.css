@@ -582,3 +582,12 @@ h1, h2, h3, p, figure, blockquote, dl, dd { margin: 0; }
 @media (max-width: 760px) { .to-top { right: 16px; bottom: 16px; width: 44px; height: 44px; } }
 
 .project--wide .project__count { right: auto; left: 14px; }
+
+/* ---------- Recommendations: feature + attribution ---------- */
+.quote--feature { grid-column: 1 / -1; }
+.quote--feature blockquote { font-size: 23px; }
+.quote__who { display: flex; flex-direction: column; line-height: 1.3; }
+.quote__who b { color: var(--text); font-weight: 600; font-size: 15.5px; }
+.quote__who span { color: var(--dim); font-size: 13px; }
+.quotes__cta { display: flex; justify-content: center; margin-top: 28px; }
+@media (max-width: 760px) { .quote--feature blockquote { font-size: 19px; } }
