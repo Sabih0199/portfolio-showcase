@@ -597,3 +597,45 @@ h1, h2, h3, p, figure, blockquote, dl, dd { margin: 0; }
 .socials { display: flex; justify-content: center; gap: 12px; margin-top: 18px; }
 .socials a { display: grid; place-items: center; width: 44px; height: 44px; border-radius: 50%; border: 1px solid var(--line-2); color: var(--muted); transition: color .2s, border-color .2s, transform .25s var(--ease), background .2s; }
 .socials a:hover { color: var(--accent-ink); background: var(--accent); border-color: var(--accent); transform: translateY(-3px); }
+
+/* ---------- Verified credential band ---------- */
+.credential { padding: 0 0 128px; margin-top: -64px; }
+.credcard {
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  align-items: center;
+  gap: 32px;
+  padding: 32px 36px;
+  border-radius: var(--radius);
+  border: 1px solid var(--line-2);
+  background:
+    radial-gradient(600px 240px at 0% 0%, rgba(200,242,107,.12), transparent 70%),
+    var(--surface);
+  position: relative;
+  overflow: hidden;
+}
+.credcard::after {
+  content: "VERIFIED";
+  position: absolute; top: 16px; right: 20px;
+  font-family: var(--mono); font-size: 11px; letter-spacing: .18em;
+  color: var(--accent); opacity: .5;
+}
+.credcard__seal {
+  display: grid; place-items: center;
+  width: 64px; height: 64px; border-radius: 50%;
+  background: var(--accent-soft); color: var(--accent);
+  border: 1px solid rgba(200,242,107,.3);
+}
+.credcard__eyebrow { font-family: var(--mono); font-size: 12px; color: var(--dim); text-transform: uppercase; letter-spacing: .06em; }
+.credcard__title { font-size: clamp(22px, 2.6vw, 30px); letter-spacing: -0.025em; font-weight: 600; margin-top: 6px; }
+.credcard__issuer { color: var(--muted); font-size: 15px; margin-top: 4px; }
+.credcard__meta { display: flex; gap: 32px; }
+.credcard__meta dt { font-family: var(--mono); font-size: 11px; color: var(--dim); text-transform: uppercase; letter-spacing: .06em; }
+.credcard__meta dd { margin-top: 4px; font-size: 15px; font-weight: 500; white-space: nowrap; }
+
+@media (max-width: 860px) {
+  .credential { padding-bottom: 88px; margin-top: 0; }
+  .credcard { grid-template-columns: 1fr; gap: 20px; padding: 28px; }
+  .credcard__meta { flex-wrap: wrap; gap: 20px 28px; }
+  .credcard::after { position: static; display: block; margin-top: 8px; }
+}
