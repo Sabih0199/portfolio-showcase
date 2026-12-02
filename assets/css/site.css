@@ -819,3 +819,6 @@ h1, h2, h3, p, figure, blockquote, dl, dd { margin: 0; }
 /* Nav tooltips point downward (nav is at the top edge) */
 .nav [data-tip]::after { bottom: auto; top: calc(100% + 10px); }
 .nav [data-tip]::before { bottom: auto; top: calc(100% + 4px); border-top-color: transparent; border-bottom-color: var(--text); }
+
+/* About: gaming note spacing (moved off an inline style for CSP) */
+.about-gaming { margin-top: 36px; }

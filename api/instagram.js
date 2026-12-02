@@ -15,7 +15,7 @@ export default async function handler(req, res) {
     const r = await fetch(url);
     const j = await r.json();
     if (!Array.isArray(j.data)) {
-      res.status(200).json({ items: [], error: j.error ? "api_error" : "no_data" });
+      res.status(200).json({ items: [], error: j.error ? "api_error" : "no_data", detail: j.error ? (j.error.message || j.error.type || "") : "", code: j.error && j.error.code });
       return;
     }
     const items = j.data
