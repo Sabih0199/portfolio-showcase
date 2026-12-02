@@ -37,12 +37,12 @@ export default async function handler(req, res) {
       const accRes = await fetch(`${GRAPH}/me/accounts?fields=instagram_business_account{id}&access_token=${tk}`);
       const acc = await accRes.json();
       if (acc.error) {
-        res.status(200).json({ items: [], error: "accounts_error", detail: acc.error.message, code: acc.error.code, igDetail: a.error && a.error.message });
+        res.status(200).json({ items: [], error: "accounts_error", detail: acc.error.message, code: acc.error.code, igDetail: a.error && a.error.message, tok_len: token.length });
         return;
       }
       const page = (acc.data || []).find((p) => p.instagram_business_account);
       igId = page && page.instagram_business_account.id;
-      if (!igId) { res.status(200).json({ items: [], error: "no_ig_account", igDetail: a.error && a.error.message }); return; }
+      if (!igId) { res.status(200).json({ items: [], error: "no_ig_account", igDetail: a.error && a.error.message, tok_len: token.length }); return; }
     }
 
     const mRes = await fetch(`${GRAPH}/${igId}/media?fields=${FIELDS}&limit=9&access_token=${tk}`);
