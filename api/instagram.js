@@ -4,7 +4,8 @@
 // Media URLs from Instagram's CDN are short-lived, so this is cached only
 // briefly and re-fetched to keep fresh URLs.
 export default async function handler(req, res) {
-  const token = process.env.IG_ACCESS_TOKEN;
+  let token = process.env.IG_ACCESS_TOKEN;
+  if (token) token = token.trim().replace(/^["']|["']$/g, "").trim();
   if (!token) {
     res.status(200).json({ items: [], error: "no_token" });
     return;
