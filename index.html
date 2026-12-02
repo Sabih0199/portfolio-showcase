@@ -84,7 +84,7 @@
 
   <!-- ===== Nav ===== -->
   <header class="nav">
-    <a class="nav__brand" href="#top" aria-label="Sabih Ali, back to top">
+    <a class="nav__brand" href="#top" aria-label="Sabih Ali, back to top" data-tip="Top">
       <span class="mono-mark">SA</span>
     </a>
     <nav aria-label="Primary">
@@ -93,6 +93,7 @@
         <li><a href="#work">Work</a></li>
         <li><a href="#stack">Stack</a></li>
         <li><a href="#kind-words">Reviews</a></li>
+        <li><a href="about.html" class="nav__about">More than code <span aria-hidden="true">↗</span></a></li>
       </ul>
     </nav>
     <a class="btn btn--sm btn--accent" href="#contact">Let’s talk</a>
@@ -173,13 +174,13 @@
 
           <article class="card reveal">
             <p class="tag">Agency · BerTech LLC</p>
-            <h3>U.S. client sites</h3>
-            <p>Production websites for U.S. businesses, built in React, Next.js and WordPress, with API integrations, performance work and fully responsive layouts.</p>
+            <h3>US client sites</h3>
+            <p>Production websites for US businesses, built in React, Next.js and WordPress, with API integrations, performance work and fully responsive layouts.</p>
           </article>
 
           <article class="card card--quote reveal">
             <p class="tag">How I work</p>
-            <p class="big">AI speeds up the drafting. <em class="serif">Judgement</em> keeps it clean.</p>
+            <p class="big">AI speeds up the drafting. <em class="serif">Judgment</em> keeps it clean.</p>
             <p>I vibe-code with Cursor and Claude to explore solutions, scaffold components and debug faster — then review the output and own what ships.</p>
           </article>
         </div>
@@ -227,7 +228,7 @@
             <div class="job__body">
               <h3>Frontend Developer <span>· BerTech LLC</span></h3>
               <ul>
-                <li>Built production-ready websites for U.S.-based businesses and organizations.</li>
+                <li>Built production-ready websites for US-based businesses and organizations.</li>
                 <li>Turned designs and business requirements into working interfaces across many client projects.</li>
                 <li>Integrated APIs, optimized frontend performance, and built responsive layouts for desktop, tablet and mobile.</li>
               </ul>
@@ -688,7 +689,7 @@
 
         <div class="stack">
           <div class="stack__group reveal">
-            <h3>Frameworks</h3>
+            <h3>Frameworks &amp; libraries</h3>
             <ul class="chips chips--lg"><li>React</li><li>Next.js</li><li>Vue / Vuetify</li><li>React Native</li></ul>
           </div>
           <div class="stack__group reveal">
@@ -791,7 +792,11 @@
   <footer class="footer">
     <div class="wrap footer__inner">
       <span>© <span id="year">2026</span> Sabih Ali</span>
-      <a href="#top">Back to top ↑</a>
+      <span class="footer__built">Vibe-coded with Cursor &amp; Claude Code · reviewed line by line</span>
+      <nav class="footer__nav">
+        <a href="about.html">More about me ↗</a>
+        <a href="#top">Back to top ↑</a>
+      </nav>
     </div>
   </footer>
 

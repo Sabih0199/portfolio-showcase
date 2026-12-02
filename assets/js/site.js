@@ -69,7 +69,8 @@
     }, 2600);
   }
 
-  /* Project filters + "show more" */
+  /* Project filters, "show more" + lightbox — only on pages with the gallery */
+  if (document.getElementById("lightbox")) {
   const filters = document.querySelectorAll(".filter");
   const projects = document.querySelectorAll(".project");
   const moreWrap = document.querySelector(".projects__more");
@@ -166,6 +167,7 @@
       else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus(); }
     }
   });
+  } /* end gallery guard */
 
   /* Copy email */
   const toast = document.getElementById("toast");
@@ -192,4 +194,51 @@
       }
     })
   );
+
+  /* YouTube feed: refresh with the newest videos when the API is reachable.
+     Falls back silently to the baked-in tiles (e.g. opened as a local file). */
+  const ytFeed = document.getElementById("yt-feed");
+  if (ytFeed) {
+    const esc = (s) => { const d = document.createElement("div"); d.textContent = s; return d.innerHTML; };
+    fetch("/api/youtube")
+      .then((r) => (r.ok ? r.json() : null))
+      .then((data) => {
+        if (!data || !Array.isArray(data.items) || !data.items.length) return;
+        ytFeed.innerHTML = data.items
+          .map((v) => {
+            const id = encodeURIComponent(v.id);
+            const t = esc(v.title || "");
+            return `<a class="short" href="https://www.youtube.com/watch?v=${id}" target="_blank" rel="noopener noreferrer">
+            <span class="short__thumb"><img src="https://i.ytimg.com/vi/${id}/hqdefault.jpg" alt="${t}" loading="lazy"><span class="short__play" aria-hidden="true">▶</span></span>
+            <span class="short__title">${t}</span>
+          </a>`;
+          })
+          .join("");
+      })
+      .catch(() => {});
+  }
+
+  /* Instagram feed: shows recent posts when the API returns data.
+     Stays hidden (just the follow button shows) if there's no data. */
+  const igFeed = document.getElementById("ig-feed");
+  if (igFeed) {
+    const escI = (s) => { const d = document.createElement("div"); d.textContent = s; return d.innerHTML; };
+    fetch("/api/instagram")
+      .then((r) => (r.ok ? r.json() : null))
+      .then((data) => {
+        if (!data || !Array.isArray(data.items) || !data.items.length) return;
+        igFeed.innerHTML = data.items
+          .slice(0, 9)
+          .map((m) => {
+            const cap = escI(m.caption || "Instagram post");
+            return `<a class="ig__item" href="${escI(m.permalink)}" target="_blank" rel="noopener noreferrer" aria-label="${cap}">
+            <img src="${escI(m.img)}" alt="${cap}" loading="lazy">
+            ${m.type === "VIDEO" ? '<span class="ig__play" aria-hidden="true">▶</span>' : ""}
+          </a>`;
+          })
+          .join("");
+        igFeed.hidden = false;
+      })
+      .catch(() => {});
+  }
 })();
